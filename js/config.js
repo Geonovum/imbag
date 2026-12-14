@@ -5,7 +5,7 @@ var respecConfig =
   //subtitle: "versie 2.0.1",
   shortName: "imbag",
   pubDomain: "bag",
-  specStatus: "wv",
+  specStatus: "def",
   specType: "st",
   license: "cc-by-nd",
   publishDate: "2027-01-01",
