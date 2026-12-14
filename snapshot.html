@@ -28,7 +28,7 @@ dfn{cursor:pointer}
       
 <link rel="shortcut icon" type="image/x-icon" href="https://docs.geostandaarden.nl/media/Geonovum.ico">
       
-<title>Catalogus Basisregistratie Adressen en Gebouwen</title>
+<title>Catalogus Basisregistratie Adressen en Gebouwen 2.0.1</title>
       
       
       
@@ -101,7 +101,7 @@ img.license{float:left;padding-right:5px;background:0 0}
     color: white;
     white-space: nowrap;
     z-index: 1;
-    background-color: #FF0000;
+    background-color: #045D9F;
   }
 </style>
 <script type="text/javascript">
@@ -123,7 +123,8 @@ img.license{float:left;padding-right:5px;background:0 0}
       "id": "Geonovum",
       "height": 67,
       "width": 132,
-      "url": "https://www.geonovum.nl/geo-standaarden"
+      "url": "https://www.geonovum.nl/geo-standaarden",
+      "ico": "https://docs.geostandaarden.nl/media/Geonovum.ico"
     }
   ],
   "postProcess": [
@@ -161,7 +162,6 @@ img.license{float:left;padding-right:5px;background:0 0}
       "vv": "Proposed recommendation",
       "def": "Recommendation",
       "ld": "Living document",
-      "basis": "Document",
       "no": "Norm",
       "st": "Standard",
       "im": "Information model",
@@ -178,7 +178,6 @@ img.license{float:left;padding-right:5px;background:0 0}
       "vv": "Versie ter vaststelling",
       "def": "Vastgestelde versie",
       "ld": "Levend document",
-      "basis": "Document",
       "no": "Norm",
       "st": "Standaard",
       "im": "Informatiemodel",
@@ -197,7 +196,6 @@ img.license{float:left;padding-right:5px;background:0 0}
       "wv": "Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen stabiel document.",
       "cv": "Dit is een consultatieversie.",
       "vv": "Dit is de definitieve conceptversie van dit document. Wijzigingen naar aanleiding van consultaties zijn doorgevoerd.",
-      "basis": "Dit is een document zonder officiële status.",
       "ld": "Dit is een levend document dat regelmatig gewijzigd wordt."
     },
     "en": {
@@ -206,16 +204,14 @@ img.license{float:left;padding-right:5px;background:0 0}
       "wv": "This is a working draft that can be changed, removed or replaced by other documents at any time. It is not a stable document.",
       "cv": "This is a stable draft, published for public comment.",
       "vv": "This is the final draft of this document. Edits resulting from consultations have been applied.",
-      "basis": "This document has no official standing.",
       "ld": "This is a living document, which is updated regularly."
     }
   },
   "labelColor": {
     "def": "#045D9F",
-    "wv": "#FF0000",
+    "wv": "#EE0000",
     "cv": "#045D9F",
     "vv": "#045D9F",
-    "basis": "#80CC28",
     "ld": "#80CC28"
   },
   "licenses": {
@@ -223,7 +219,7 @@ img.license{float:left;padding-right:5px;background:0 0}
       "name": "Creative Commons 0 Public Domain Dedication",
       "short": "CC0",
       "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "image": "https://docs.geostandaarden.nl/media/CC-Licentie.svg"
+      "image": "https://docs.geostandaarden.nl/media/cc-zero.svg"
     },
     "cc-by": {
       "name": "Creative Commons Attribution 4.0 International Public License",
@@ -1306,7 +1302,7 @@ img.license{float:left;padding-right:5px;background:0 0}
   "title": "Catalogus Basisregistratie Adressen en Gebouwen",
   "shortName": "imbag",
   "pubDomain": "bag",
-  "specStatus": "wv",
+  "specStatus": "def",
   "specType": "st",
   "publishDate": "2027-01-01",
   "publishVersion": "2.0.1",
@@ -1325,16 +1321,16 @@ img.license{float:left;padding-right:5px;background:0 0}
 <link rel="stylesheet" href="https://tools.geostandaarden.nl/respec/style/base.css"></head>
    <body class="h-entry informative"><div class="head">
     <a class="logo" href="https://www.geonovum.nl/geo-standaarden"><img alt="Geonovum" height="67" id="Geonovum" src="https://docs.geostandaarden.nl/media/Geonovum.svg" width="132">
-  </a> <h1 id="title" class="title">Catalogus Basisregistratie Adressen en Gebouwen</h1>
+  </a> <h1 id="title" class="title">Catalogus Basisregistratie Adressen en Gebouwen 2.0.1</h1>
     
     <h2>
       Geonovum Standaard<br>
-      Werkversie
-      <time class="dt-published" datetime="2027-01-01">20 november 2026</time>
+      Vastgestelde versie
+      <time class="dt-published" datetime="2027-01-01">01 januari 2027</time>
     </h2>
     <dl>
       <dt>Deze versie:</dt><dd class="status">
-              <a class="u-url status" href="https://geonovum.github.io/imbag/">https://geonovum.github.io/imbag/</a>
+              <a class="u-url status" href="https://docs.geostandaarden.nl/bag/def-st-imbag-20270101">https://docs.geostandaarden.nl/bag/def-st-imbag-20270101</a>
             </dd>
       <dt>Laatst gepubliceerde versie:</dt><dd>
               <a href="https://docs.geostandaarden.nl/bag/imbag/">https://docs.geostandaarden.nl/bag/imbag/</a>
@@ -7574,4 +7570,4 @@ function hidePanel(panel) {
   panel.hidden = true;
   panel.classList.remove("docked");
 }
-})()</script><div class="sidelabel">Geonovum Standaard - Werkversie</div><script src="https://gitdocumentatie.logius.nl/publicatie/respec/fixup.js"></script></body></html>
+})()</script><div class="sidelabel">Geonovum Standaard - Vastgestelde versie</div><script src="https://gitdocumentatie.logius.nl/publicatie/respec/fixup.js"></script></body></html>
