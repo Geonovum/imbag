@@ -5,7 +5,7 @@ var respecConfig =
   //subtitle: "versie 2.0.1",
   shortName: "imbag",
   pubDomain: "bag",
-  specStatus: "def",
+  specStatus: "wv",
   specType: "st",
   license: "cc-by-nd",
   publishDate: "2027-01-01",
@@ -13,7 +13,7 @@ var respecConfig =
   //  "https://test.docs.geostandaarden.nl/bag/vv-st-imbag-20261020/"
   //],
   publishVersion: "2.0.1",
-  //-- Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beide aan/uit! Vorige versie kan ook cv of vv zijn.
+  //-- Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beide aan/uit! Vorige versie kan ook cv, vv of ld zijn.
   // previousPublishDate: "2026-10-20",
   // previousMaturity: "vv",  
   prevVersion: "https://www.geobasisregistraties.nl/site/binaries/site-content/collections/documents/2018/03/12/catalogus-2018/Catalogus-BAG-2018.pdf",
