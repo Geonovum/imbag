@@ -2,25 +2,23 @@
 var respecConfig =
 {
   title: "Catalogus Basisregistratie Adressen en Gebouwen",
-  //subtitle: "versie 2.0.1",
+  //gebruik publishVersion ipv subtitle: "versie 2.0.1",
   shortName: "imbag",
   pubDomain: "bag",
-  specStatus: "wv",
+  specStatus: "def",
   specType: "st",
   license: "cc-by-nd",
   publishDate: "2027-01-01",
-  //latestVersion: [
-  //  "https://test.docs.geostandaarden.nl/bag/vv-st-imbag-20261020/"
-  //],
   publishVersion: "2.0.1",
-  //-- Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beide aan/uit! Vorige versie kan ook cv, vv of ld zijn.
-  // previousPublishDate: "2026-10-20",
-  // previousMaturity: "vv",  
-  prevVersion: "https://www.geobasisregistraties.nl/site/binaries/site-content/collections/documents/2018/03/12/catalogus-2018/Catalogus-BAG-2018.pdf",
+  //previousPublishVersion: "2018",
+  // Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beide aan/uit! 
+  // Vorige versie kan ook cv, vv of ld zijn.
+  previousPublishDate: "2018-07-01",
+  previousMaturity: "def",
   github: "https://github.com/geonovum/imbag/",
-  issueBase: "https://github.com/geonovum/imbag/issues/",
-  edDraftURI: "https://geonovum.github.io/imbag/",
-  canonicalURI: "https://docs.geostandaarden.nl/bag/imbag/",
+  //issueBase: "https://github.com/geonovum/imbag/issues/",
+  //edDraftURI: "https://geonovum.github.io/imbag/",
+  //canonicalURI: "https://docs.geostandaarden.nl/bag/imbag/",
   editors: [
     {
       name: "Geonovum - Kadaster - Ministerie van BZK",
